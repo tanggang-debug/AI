@@ -4,12 +4,80 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="52959948-2045-4272-9f67-618de9891fa1" name="更改" comment="first day">
-      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Image_1764149162116.jpg" afterDir="false" />
+    <list default="true" id="52959948-2045-4272-9f67-618de9891fa1" name="更改" comment="6.5 15:18">
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/agents/personal_chief.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/api/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/api/v1/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/api/v1/chat.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/api/v1/oss.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/common/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/common/logger.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/schemas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/404.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/404/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/__next.__PAGE__.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/__next._full.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/__next._head.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/__next._index.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/__next._tree.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/3-lU_kZwamlwP5QwKYkY6/_buildManifest.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/3-lU_kZwamlwP5QwKYkY6/_clientMiddlewareManifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/3-lU_kZwamlwP5QwKYkY6/_ssgManifest.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/3iku7-yYMg89tZRe_jrGC/_buildManifest.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/3iku7-yYMg89tZRe_jrGC/_clientMiddlewareManifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/3iku7-yYMg89tZRe_jrGC/_ssgManifest.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/NBk0WTkZzBv5YsHcyBu23/_buildManifest.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/NBk0WTkZzBv5YsHcyBu23/_clientMiddlewareManifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/NBk0WTkZzBv5YsHcyBu23/_ssgManifest.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/ZBj5ipNSIFEpbme3ho-DO/_buildManifest.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/ZBj5ipNSIFEpbme3ho-DO/_clientMiddlewareManifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/ZBj5ipNSIFEpbme3ho-DO/_ssgManifest.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/130b5a44b6ee2643.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/2c55f5ecc7974221.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/634965961aebb464.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/7ad6e43daf7bf923.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/7de9141b1af425c3.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/8eb74c5c23fffe65.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/9e3c95a2ab12c7c1.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/a488c2c9c34cd270.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/a6dad97d9634a72d.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/a6dad97d9634a72d.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/c13dc4b283c0c8d9.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/chunks/turbopack-c23a98272a4b92c4.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/media/4fa387ec64143e14-s.c1fdd6c2.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/media/7178b3e590c64307-s.b97b3418.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/media/797e433ab948586e-s.p.dbea232f.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/media/8a480f0b521d4e75-s.8e0177b5.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/media/bbc41e54d2fcbd21-s.799d8ef8.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/media/caa3a2e1cccd8315-s.p.853070df.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_next/static/media/favicon.0b3bf435.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_not-found/__next._full.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_not-found/__next._head.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_not-found/__next._index.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_not-found/__next._not-found.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_not-found/__next._not-found/__PAGE__.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_not-found/__next._tree.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_not-found/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/_not-found/index.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/file.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/globe.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/index.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/next.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/vercel.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/window.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/langgraph.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/lc-course.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/lc-course.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hello.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/hello.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/hello.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -21,6 +89,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Jupyter Notebook" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -55,30 +124,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "D:/PycharmProjects/lc-course",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.notebooks.jupyter.connections.configuration.JupyterServerConfigurable",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Python.main (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/PycharmProjects/lc-course/app&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;File.Encoding&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\PycharmProjects\lc-course\app" />
       <recent name="D:\PycharmProjects\lc-course" />
     </key>
   </component>
-  <component name="RunManager">
-    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.main (1)">
+    <configuration name="main (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="lc-course" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -87,12 +158,46 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/app" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/app/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="lc-course" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="PYTHONUTF8" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
       <option name="SDK_NAME" value="Python 3.13 (lc-course)" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -102,8 +207,13 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <list>
+      <item itemvalue="Python.main (1)" />
+      <item itemvalue="Python.main" />
+    </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.main (1)" />
         <item itemvalue="Python.main" />
       </list>
     </recent_temporary>
@@ -129,6 +239,10 @@
       <workItem from="1780493613030" duration="1011000" />
       <workItem from="1780494645364" duration="6675000" />
       <workItem from="1780558022870" duration="11864000" />
+      <workItem from="1780643886980" duration="6026000" />
+      <workItem from="1780651558292" duration="4812000" />
+      <workItem from="1780656427392" duration="1595000" />
+      <workItem from="1780658187948" duration="634000" />
     </task>
     <task id="LOCAL-00001" summary="first day">
       <option name="closed" value="true" />
@@ -226,7 +340,15 @@
       <option name="project" value="LOCAL" />
       <updated>1780486710954</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="6.5 15:18">
+      <option name="closed" value="true" />
+      <created>1780643952375</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1780643952375</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -267,9 +389,11 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="first day" />
-    <option name="LAST_COMMIT_MESSAGE" value="first day" />
+    <MESSAGE value="6.5 15:18" />
+    <option name="LAST_COMMIT_MESSAGE" value="6.5 15:18" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/lc_course$main.coverage" NAME="main 覆盖结果" MODIFIED="1780494777520" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/lc_course$main__1_.coverage" NAME="main (1) 覆盖结果" MODIFIED="1780658202626" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/app" />
+    <SUITE FILE_PATH="coverage/lc_course$main.coverage" NAME="main 覆盖结果" MODIFIED="1780650114637" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
